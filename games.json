@@ -124,8 +124,7 @@
     "status": "Denied",
     "reference": "",
     "anticheats": [
-      "Easy Anti-Cheat",
-      "Hyperion"
+      "EA anticheat"
     ],
     "notes": [],
     "updates": [
@@ -138,10 +137,19 @@
         "name": "Linux support disabled",
         "date": "Oct 31, 2024, 4:07 PM UTC",
         "reference": "https://x.com/PlayApex/status/1852019667315102151"
+      },
+      {
+        "name": "Switch EAC to EA Javelin Anticheat",
+        "date": "Sep, 24, 2026, 0:00 AM UTC",
+        "reference": "https://www.ea.com/games/apex-legends/apex-legends/news/javelin-anticheat-announcement"
       }
     ],
     "storeIds": {
-      "steam": "1172470"
+      "steam": "1172470",
+      "epic": {
+        "namespace": "apex-legends-006cde",
+        "slug": "apex-legends-006cde"
+      }
     },
     "slug": "apex-legends",
     "dateChanged": "2024-10-31T18:29:00.000Z"
@@ -741,7 +749,7 @@
     "logo": "",
     "native": true,
     "status": "Supported",
-    "reference": "https://github.com/Starz0r/AreWeAntiCheatYet/issues/43",
+    "reference": "https://github.com/AreWeAntiCheatYet/AreWeAntiCheatYet/issues/43",
     "anticheats": [
       "Easy Anti-Cheat"
     ],
@@ -801,7 +809,9 @@
         "reference": "https://forums.newworld.com/t/solved-please-add-easy-anticheat-support-for-linux/256617/772"
       }
     ],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "1063730"
+    },
     "slug": "new-world",
     "dateChanged": "2024-01-19T04:40:56.000Z"
   },
@@ -862,7 +872,9 @@
         "reference": "https://github.com/Starz0r/AreWeAntiCheatYet/issues/859"
       }
     ],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "3932890"
+    },
     "slug": "escape-from-tarkov",
     "dateChanged": "2024-01-19T04:40:56.000Z"
   },
@@ -1077,8 +1089,8 @@
     "name": "For Honor",
     "logo": "",
     "native": false,
-    "status": "Supported",
-    "reference": "https://www.protondb.com/app/304390",
+    "status": "Denied",
+    "reference": "https://www.ubisoft.com/en-us/game/for-honor/news-updates/4WKJhG6v6C9sbCOZkFZ6wG/ranked-faq",
     "anticheats": [
       "Easy Anti-Cheat"
     ],
@@ -1103,6 +1115,11 @@
         "name": "Steam Deck Support",
         "date": "Jul 27, 2023, 0:00 AM",
         "reference": "https://www.ubisoft.com/en-us/game/for-honor/news-updates/6jz99oXbJUVyK5h17fp6B8/patch-notes-2451-for-honor"
+      },
+      {
+        "name": "Support Denied with ranked update untill further notice.",
+        "date": "Sep 10, 2026, 0:00 AM",
+        "reference": "https://www.ubisoft.com/en-us/game/for-honor/news-updates/4WKJhG6v6C9sbCOZkFZ6wG/ranked-faq"
       }
     ],
     "storeIds": {
@@ -1338,13 +1355,19 @@
     "name": "SCUM",
     "logo": "",
     "native": false,
-    "status": "Broken",
+    "status": "Supported",
     "reference": "https://www.protondb.com/app/513710#kCSHW9b0R9",
     "anticheats": [
       "Easy Anti-Cheat"
     ],
     "notes": [],
-    "updates": [],
+    "updates": [
+      {
+        "name": "Now Supported",
+        "date": "Nov 11, 2026, 5:02 PM CET",
+        "reference": "https://store.steampowered.com/news/app/513710/view/694277269707817995"
+      }
+    ],
     "storeIds": {
       "steam": "513710"
     },
@@ -1452,14 +1475,16 @@
     "name": "Enlisted",
     "logo": "",
     "native": false,
-    "status": "Broken",
-    "reference": "",
+    "status": "Running",
+    "reference": "https://www.protondb.com/app/2051620#GPfcm5YFqn",
     "anticheats": [
       "Easy Anti-Cheat"
     ],
     "notes": [],
     "updates": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "2051620"
+    },
     "slug": "enlisted",
     "dateChanged": "2024-01-19T04:40:56.000Z"
   },
@@ -1634,7 +1659,11 @@
     "notes": [],
     "updates": [],
     "storeIds": {
-      "steam": "1359090"
+      "steam": "1359090",
+      "epic": {
+        "namespace": "0074f9a4082041f1869d9d6f26b99521",
+        "slug": "zero-hour-8449a0"
+      }
     },
     "slug": "zero-hour",
     "dateChanged": "2025-06-24T20:12:49.0000000-04:00"
@@ -1808,56 +1837,6 @@
       }
     },
     "slug": "splitgate",
-    "dateChanged": "2024-01-19T04:40:56.000Z"
-  },
-  {
-    "url": "https://blog.counter-strike.net/",
-    "name": "Counter-Strike: Global Offensive",
-    "logo": "",
-    "native": true,
-    "status": "Supported",
-    "reference": "",
-    "anticheats": [
-      "VAC"
-    ],
-    "notes": [],
-    "updates": [],
-    "storeIds": {
-      "steam": "730"
-    },
-    "slug": "counterstrike-global-offensive",
-    "dateChanged": "2024-01-19T04:40:56.000Z"
-  },
-  {
-    "url": "https://www.faceit.com",
-    "name": "Counter-Strike: Global Offensive (FACEIT)",
-    "logo": "",
-    "native": false,
-    "status": "Denied",
-    "reference": "https://www.reddit.com/r/FACEITcom/comments/r9zp7l/support_for_steam_decklinux/hng147c/",
-    "anticheats": [
-      "FACEIT"
-    ],
-    "notes": [],
-    "updates": [],
-    "storeIds": {},
-    "slug": "faceit-counterstrike-global-offensive",
-    "dateChanged": "2024-01-19T04:40:56.000Z"
-  },
-  {
-    "url": "https://esea.net",
-    "name": "Counter-Strike: Global Offensive (ESEA)",
-    "logo": "",
-    "native": false,
-    "status": "Denied",
-    "reference": "https://support.esea.net/hc/en-us/articles/360008891073-Does-the-ESEA-Client-support-Linux-Mac-OS-or-Apple-computers-in-general-",
-    "anticheats": [
-      "ESEA"
-    ],
-    "notes": [],
-    "updates": [],
-    "storeIds": {},
-    "slug": "esea-counterstrike-global-offensive",
     "dateChanged": "2024-01-19T04:40:56.000Z"
   },
   {
@@ -2129,7 +2108,9 @@
     ],
     "notes": [],
     "updates": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "2000950"
+    },
     "slug": "call-of-duty-modern-warfare-2019",
     "dateChanged": "2024-01-19T04:40:56.000Z"
   },
@@ -2182,7 +2163,9 @@
     ],
     "notes": [],
     "updates": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "905640"
+    },
     "slug": "combat-arms-reloaded",
     "dateChanged": "2024-01-20T04:40:56.000Z"
   },
@@ -2633,8 +2616,12 @@
     "notes": [],
     "updates": [],
     "storeIds": {
-      "steam": "629760"
-    },
+      "steam": "629760",
+      "epic": {
+      "namespace": "2e26af55c1a146e7a939dcc1014fc9fd",
+      "slug": "mordhau"
+    }
+},
     "slug": "mordhau",
     "dateChanged": "2024-01-19T04:40:56.000Z"
   },
@@ -2745,22 +2732,6 @@
       "steam": "17570"
     },
     "slug": "pirates-vikings-and-knights-ii",
-    "dateChanged": "2024-01-19T04:40:56.000Z"
-  },
-  {
-    "url": "",
-    "name": "Battlefield 1942",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "PunkBuster"
-    ],
-    "notes": [],
-    "updates": [],
-    "storeIds": {},
-    "slug": "battlefield-1942",
     "dateChanged": "2024-01-19T04:40:56.000Z"
   },
   {
@@ -3228,7 +3199,9 @@
     ],
     "notes": [],
     "updates": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "824270"
+    },
     "slug": "kovaak-20",
     "dateChanged": "2024-02-06T22:54:55.626Z"
   },
@@ -3829,7 +3802,9 @@
       ]
     ],
     "updates": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "1238880"
+    },
     "slug": "battlefield-hardline",
     "dateChanged": "2024-01-19T04:40:56.000Z"
   },
@@ -3955,7 +3930,9 @@
     ],
     "notes": [],
     "updates": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "33930"
+    },
     "slug": "arma-2-operation-arrowhead",
     "dateChanged": "2024-01-19T04:40:56.000Z"
   },
@@ -3971,7 +3948,9 @@
     ],
     "notes": [],
     "updates": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "721030"
+    },
     "slug": "latale",
     "dateChanged": "2024-01-19T04:40:56.000Z"
   },
@@ -3987,7 +3966,9 @@
     ],
     "notes": [],
     "updates": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "17330"
+    },
     "slug": "crysis-warhead",
     "dateChanged": "2024-01-19T04:40:56.000Z"
   },
@@ -4915,7 +4896,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "300970"
+    },
     "dateChanged": "2024-10-26T16:25:55.484593-05:00"
   },
   {
@@ -5625,27 +5608,6 @@
     "dateChanged": "2024-01-19T04:40:56.000Z"
   },
   {
-    "url": "https://www.ubisoft.com/en-us/game/xdefiant",
-    "name": "XDefiant",
-    "logo": "",
-    "native": false,
-    "status": "Supported",
-    "reference": "",
-    "anticheats": [
-      "BattlEye"
-    ],
-    "notes": [
-      [
-        "Tested during the closed beta",
-        "https://user-images.githubusercontent.com/97386118/234555714-514cc437-4443-4213-be64-bdacbccccee3.png"
-      ]
-    ],
-    "updates": [],
-    "storeIds": {},
-    "slug": "xdefiant",
-    "dateChanged": "2024-01-19T04:40:56.000Z"
-  },
-  {
     "url": "https://roblox.com",
     "name": "Roblox",
     "logo": "",
@@ -5890,7 +5852,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "730"
+    },
     "dateChanged": "2024-01-19T04:40:56.000Z"
   },
   {
@@ -5906,7 +5870,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "1473480"
+    },
     "dateChanged": "2024-11-11T06:05:11.339Z"
   },
   {
@@ -5922,7 +5888,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "3595270"
+    },
     "dateChanged": "2024-01-19T04:40:56.000Z"
   },
   {
@@ -6116,13 +6084,23 @@
     "name": "ARC Raiders",
     "logo": "",
     "native": false,
-    "status": "Running",
+    "status": "Supported",
     "reference": "",
     "anticheats": [
       "Easy Anti-Cheat"
     ],
-    "updates": [],
-    "notes": [],
+    "updates": [
+      {
+        "name": "Steam Deck verified",
+        "date": "Jul. 10, 2026, 02:44UTC",
+        "reference": "https://steamdb.info/changelist/37155792/"
+      }
+    ],
+    "notes": [
+      [
+        "Just like the Finals, support breaks sometimes. Report this, they usually work on it quickly."
+      ]
+    ],
     "storeIds": {
       "steam": "1808500",
       "epic": {
@@ -6145,7 +6123,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "1501750"
+    },
     "dateChanged": "2024-01-19T04:40:56.000Z"
   },
   {
@@ -6165,29 +6145,6 @@
       "steam": "2064870"
     },
     "dateChanged": "2025-06-18T15:20:49.0000000-04:00"
-  },
-  {
-    "url": "",
-    "slug": "block-n-load-2",
-    "name": "Block N Load 2",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Easy Anti-Cheat"
-    ],
-    "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "storeIds": {
-      "steam": "1551810"
-    },
-    "dateChanged": "2024-10-13T20:19:23.723Z"
   },
   {
     "url": "",
@@ -6306,9 +6263,15 @@
     "status": "Running",
     "reference": "",
     "anticheats": [
-      "nProtect GameGuard"
+      "Easy Anti-Cheat"
     ],
-    "updates": [],
+    "updates": [
+      {
+        "name": "Switched from nProtect to EAC",
+        "date": "Tue, Oct 20, 2026, 08:00:00 AM (Central European Summer Time)",
+        "reference": "https://store.steampowered.com/news/app/553850/view/713415392836453548?l=english"
+      }
+    ],
     "notes": [],
     "storeIds": {
       "steam": "553850"
@@ -6345,23 +6308,6 @@
     "dateChanged": "2024-12-07T17:22:04.182Z"
   },
   {
-    "url": "https://pc.wfclutch.com/",
-    "slug": "warface-clutch",
-    "name": "Warface: Clutch",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "FairFight",
-      "MY.GAMES Anti-Cheat"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-09-15T22:37:01.005Z"
-  },
-  {
     "url": "",
     "slug": "dark-messiah-of-might-magic",
     "name": "Dark Messiah of Might & Magic",
@@ -6374,15 +6320,17 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "2100"
+    },
     "dateChanged": "2024-02-10T21:52:02.273Z"
   },
   {
-    "url": "",
+    "url": "https://www.blazinggriffin.com/project/the-ship-remasted/",
     "slug": "the-ship-remastered",
     "name": "The Ship: Remastered",
     "logo": "",
-    "native": false,
+    "native": true,
     "status": "Running",
     "reference": "",
     "anticheats": [
@@ -6390,7 +6338,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "383790"
+    },
     "dateChanged": "2024-02-12T01:11:04.919Z"
   },
   {
@@ -6584,15 +6534,23 @@
     "name": "HAWKED",
     "logo": "",
     "native": false,
-    "status": "Broken",
-    "reference": "",
+    "status": "Supported",
+    "reference": "https://www.protondb.com/app/1955960#edW1GRLAL8",
     "anticheats": [
       "MY.GAMES Anti-Cheat"
     ],
-    "updates": [],
+    "updates": {
+      "name": "Play HAWKED Anywhere: Now on Steam Deck!",
+      "date": "Aug 07, 2024, 12:09 PM GMT+3",
+      "reference": "https://steamcommunity.com/games/1955960/announcements/detail/4380397191418147903"
+    },
     "notes": [],
     "storeIds": {
-      "steam": "1955960"
+      "steam": "1955960",
+      "epic": {
+        "namespace": "9492a5380afe447c82348cd5ae149c9b",
+        "slug": "hawked-b256b5"
+      }
     },
     "dateChanged": "2024-09-15T22:37:01.023Z"
   },
@@ -6633,7 +6591,9 @@
         null
       ]
     ],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "2687970"
+    },
     "dateChanged": "2024-02-20T21:15:15.800Z"
   },
   {
@@ -6667,7 +6627,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "1531430"
+    },
     "dateChanged": "2024-02-20T21:06:18.474Z"
   },
   {
@@ -6764,7 +6726,7 @@
     "dateChanged": "2024-02-22T20:01:41.780Z"
   },
   {
-    "url": "",
+    "url": "https://teamfighttactics.leagueoflegends.com",
     "slug": "teamfight-tactics",
     "name": "Teamfight Tactics",
     "logo": "",
@@ -6789,7 +6751,7 @@
     "dateChanged": "2024-02-23T20:28:08.195Z"
   },
   {
-    "url": "",
+    "url": "https://www.smite2.com/",
     "slug": "smite-2",
     "name": "Smite 2",
     "logo": "",
@@ -6802,7 +6764,11 @@
     "updates": [],
     "notes": [],
     "storeIds": {
-      "steam": "2437170"
+      "steam": "2437170",
+      "epic": {
+        "slug": "smite-2",
+        "namespace": "smite-2"
+      }
     },
     "dateChanged": "2024-02-24T04:19:43.190Z"
   },
@@ -6823,22 +6789,6 @@
       "steam": "1011810"
     },
     "dateChanged": "2024-02-24T04:48:48.953Z"
-  },
-  {
-    "url": "",
-    "slug": "cs2-faceit",
-    "name": "Counter-Strike 2 (FACEIT)",
-    "logo": "",
-    "native": false,
-    "status": "Denied",
-    "reference": "https://www.reddit.com/r/FACEITcom/comments/xhdr4s/comment/ioxqucy/",
-    "anticheats": [
-      "FACEIT"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-02-24T21:38:19.487Z"
   },
   {
     "url": "",
@@ -6959,11 +6909,13 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "444200"
+    },
     "dateChanged": "2024-02-27T21:32:37.805Z"
   },
   {
-    "url": "",
+    "url": "https://www.mir4global.com/",
     "slug": "mir4",
     "name": "MIR4",
     "logo": "",
@@ -6975,7 +6927,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "1623660"
+    },
     "dateChanged": "2024-02-28T20:51:23.778Z"
   },
   {
@@ -6991,7 +6945,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "21090"
+    },
     "dateChanged": "2024-02-28T21:13:41.615Z"
   },
   {
@@ -7013,7 +6969,11 @@
       ]
     ],
     "storeIds": {
-      "steam": "2411280"
+      "steam": "2411280",
+      "epic": {
+        "namespace": "the-bornless-6671a5",
+        "slug": "the-bornless-6671a5"
+      }
     },
     "dateChanged": "2024-05-10T04:47:27.068Z"
   },
@@ -7145,7 +7105,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "2050420"
+    },
     "dateChanged": "2024-03-07T22:15:44.135Z"
   },
   {
@@ -7155,18 +7117,15 @@
     "logo": "",
     "native": false,
     "status": "Running",
-    "reference": "",
+    "reference": "https://www.protondb.com/app/4162040",
     "anticheats": [
       "miHoYo Protect"
     ],
     "updates": [],
-    "notes": [
-      [
-        "",
-        null
-      ]
-    ],
-    "storeIds": {},
+    "notes": [],
+    "storeIds": {
+      "steam": "4162040"
+    },
     "dateChanged": "2024-07-31T00:01:49.730Z"
   },
   {
@@ -7182,7 +7141,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "2582560"
+    },
     "dateChanged": "2024-09-15T22:37:01.048Z"
   },
   {
@@ -7264,7 +7225,9 @@
       }
     ],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "1922560"
+    },
     "dateChanged": "2024-08-25T21:58:41.996Z"
   },
   {
@@ -7287,28 +7250,12 @@
   },
   {
     "url": "",
-    "slug": "csgo-esl",
-    "name": "Counter-Strike: Global Offensive (ESL)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "ESL Wire"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-03-13T21:56:13.188Z"
-  },
-  {
-    "url": "",
     "slug": "midair-2",
     "name": "Midair 2",
     "logo": "",
     "native": false,
-    "status": "Broken",
-    "reference": "",
+    "status": "Running",
+    "reference": "https://www.protondb.com/app/1231210#gQNEHYJvWx",
     "anticheats": [
       "Easy Anti-Cheat"
     ],
@@ -7320,12 +7267,12 @@
       ]
     ],
     "storeIds": {
-      "steam": "1469060"
+      "steam": "1231210"
     },
     "dateChanged": "2024-09-01T22:22:14.478Z"
   },
   {
-    "url": "",
+    "url": "https://2xko.riotgames.com/en-us/",
     "slug": "2xko",
     "name": "2XKO",
     "logo": "",
@@ -7339,22 +7286,6 @@
     "notes": [],
     "storeIds": {},
     "dateChanged": "2025-12-11T00:26:07.0000000-05:00"
-  },
-  {
-    "url": "",
-    "slug": "cs2-esea",
-    "name": "Counter-Strike 2 (ESEA)",
-    "logo": "",
-    "native": false,
-    "status": "Denied",
-    "reference": "https://support.esea.net/hc/en-us/articles/360008891073-Does-the-ESEA-Client-support-Linux-Mac-OS-or-Apple-computers-in-general-",
-    "anticheats": [
-      "ESEA"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-02-24T21:38:19.487Z"
   },
   {
     "url": "",
@@ -7405,24 +7336,10 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "1456940"
+    },
     "dateChanged": "2024-09-15T22:37:01.062Z"
-  },
-  {
-    "url": "",
-    "slug": "cs2-esl",
-    "name": "Counter-Strike 2 (ESL)",
-    "logo": "",
-    "native": false,
-    "status": "Denied",
-    "reference": "",
-    "anticheats": [
-      "ESL Wire"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-03-13T21:56:13.188Z"
   },
   {
     "url": "",
@@ -7455,7 +7372,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "2524890"
+    },
     "dateChanged": "2024-03-13T21:56:13.188Z"
   },
   {
@@ -7513,7 +7432,7 @@
     "dateChanged": "2025-12-11T00:40:24.0000000-05:00"
   },
   {
-    "url": "",
+    "url": "https://worldofwarcraft.blizzard.com/en-us/",
     "slug": "wow",
     "name": "World of Warcraft",
     "logo": "",
@@ -7648,22 +7567,6 @@
   },
   {
     "url": "",
-    "slug": "cod-warzone-2",
-    "name": "Call of Duty: Warzone 2.0",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "RICOCHET"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-05-22T04:43:24.490Z"
-  },
-  {
-    "url": "",
     "slug": "beautiful-light",
     "name": "Beautiful Light",
     "logo": "",
@@ -7686,7 +7589,7 @@
     "dateChanged": "2024-05-22T22:24:18.973Z"
   },
   {
-    "url": "",
+    "url": "https://starcraft2.blizzard.com/en-us/",
     "slug": "starcraft-ii",
     "name": "StarCraft II",
     "logo": "",
@@ -7700,43 +7603,6 @@
     "notes": [],
     "storeIds": {},
     "dateChanged": "2024-05-25T00:57:37.684Z"
-  },
-  {
-    "url": "",
-    "slug": "wakerunners",
-    "name": "Wakerunners",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Nexon Game Security"
-    ],
-    "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "storeIds": {},
-    "dateChanged": "2024-05-25T17:40:12.974Z"
-  },
-  {
-    "url": "",
-    "slug": "sfv-for-esl",
-    "name": "Street Fighter V (ESL)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "ESL Wire"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-05-27T02:52:10.810Z"
   },
   {
     "url": "",
@@ -7774,41 +7640,9 @@
     "dateChanged": "2024-05-23T22:24:18.973Z"
   },
   {
-    "url": "",
-    "slug": "mortal-kombat-x-for-esl",
-    "name": "Mortal Kombat X (ESL)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "ESL Wire"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-05-30T23:18:21.782Z"
-  },
-  {
-    "url": "",
-    "slug": "dota-2-for-faceit",
-    "name": "Dota 2 (FACEIT)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "FACEIT"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-05-31T16:21:54.157Z"
-  },
-  {
-    "url": "",
+    "url": "https://www.playperfectworld.com/",
     "slug": "perfect-world-m",
-    "name": "Perfect World M",
+    "name": "Perfect World Mobile",
     "logo": "",
     "native": false,
     "status": "Broken",
@@ -7843,38 +7677,6 @@
       "steam": "1556100"
     },
     "dateChanged": "2024-06-04T19:34:56.201Z"
-  },
-  {
-    "url": "",
-    "slug": "wot-for-esl",
-    "name": "World of Tanks (ESL)",
-    "logo": "",
-    "native": false,
-    "status": "Denied",
-    "reference": "",
-    "anticheats": [
-      "ESL Wire"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-06-05T20:12:23.036Z"
-  },
-  {
-    "url": "",
-    "slug": "fifa-23-for-faceit",
-    "name": "EA SPORTS™ FIFA 23 (FACEIT)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "FACEIT"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-08-25T21:58:42.008Z"
   },
   {
     "url": "",
@@ -7914,55 +7716,7 @@
     "dateChanged": "2024-06-08T22:42:43.843Z"
   },
   {
-    "url": "",
-    "slug": "mortal-kombat-11-for-esl",
-    "name": "Mortal Kombat 11 (ESL)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "ESL Wire"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-06-10T01:27:32.177Z"
-  },
-  {
-    "url": "",
-    "slug": "lol-for-faceit",
-    "name": "League of Legends (FACEIT)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "FACEIT"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-06-10T22:20:18.514Z"
-  },
-  {
-    "url": "",
-    "slug": "csgo-for-esportal",
-    "name": "Counter-Strike: Global Offensive (Esportal)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Esportal"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-06-10T22:20:18.514Z"
-  },
-  {
-    "url": "",
+    "url": "https://www.fragpunk.com",
     "slug": "fragpunk",
     "name": "FragPunk",
     "logo": "",
@@ -8004,54 +7758,6 @@
   },
   {
     "url": "",
-    "slug": "ggst-for-esl",
-    "name": "Guilty Gear: Strive (ESL)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "ESL Wire"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-06-14T22:58:58.152Z"
-  },
-  {
-    "url": "",
-    "slug": "r6siege-for-faceit",
-    "name": "Rainbow Six: Siege (FACEIT)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "FACEIT"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-06-16T01:11:32.919Z"
-  },
-  {
-    "url": "",
-    "slug": "dota2-for-esportal",
-    "name": "Dota 2 (Esportal)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Esportal"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-06-16T23:50:18.702Z"
-  },
-  {
-    "url": "",
     "slug": "project-l33t",
     "name": "Project L33T",
     "logo": "",
@@ -8089,22 +7795,6 @@
   },
   {
     "url": "",
-    "slug": "tekken-7-for-esl",
-    "name": "Tekken 7 (ESL)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "ESL Wire"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-06-19T21:59:33.994Z"
-  },
-  {
-    "url": "",
     "slug": "rocket-league",
     "name": "Rocket League®",
     "logo": "",
@@ -8129,38 +7819,6 @@
       }
     },
     "dateChanged": "2026-04-28T10:00:00.000Z"
-  },
-  {
-    "url": "",
-    "slug": "rocket-league-for-faceit",
-    "name": "Rocket League (FACEIT)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "FACEIT"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-06-20T21:56:43.000Z"
-  },
-  {
-    "url": "",
-    "slug": "cs2-for-esportal",
-    "name": "Counter-Strike 2 (Esportal)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Esportal"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-06-21T21:16:18.423Z"
   },
   {
     "url": "https://www.strinova.com/",
@@ -8202,38 +7860,6 @@
     "dateChanged": "2024-06-23T21:31:29.072Z"
   },
   {
-    "url": "",
-    "slug": "fifa-23-for-esl",
-    "name": "FIFA 23 (ESL)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "ESL Wire"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-06-25T00:27:44.427Z"
-  },
-  {
-    "url": "",
-    "slug": "ow2-for-faceit",
-    "name": "Overwatch 2 (FACEIT)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "FACEIT"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-06-26T03:05:13.012Z"
-  },
-  {
     "url": "https://momentum-mod.org/",
     "slug": "momentum-mod",
     "name": "Momentum Mod",
@@ -8271,38 +7897,6 @@
     "notes": [],
     "storeIds": {},
     "dateChanged": "2024-06-27T20:34:32.020Z"
-  },
-  {
-    "url": "",
-    "slug": "sf6-for-esl",
-    "name": "Street Fighter 6 (ESL)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "ESL Wire"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-06-28T20:04:32.807Z"
-  },
-  {
-    "url": "",
-    "slug": "valorant-for-faceit",
-    "name": "Valorant (FACEIT)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "FACEIT"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-06-29T19:21:58.319Z"
   },
   {
     "url": "https://sbox.game/",
@@ -8343,22 +7937,6 @@
   },
   {
     "url": "",
-    "slug": "nba-2k24-for-esl",
-    "name": "NBA 2K24 (ESL)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "ESL Wire"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-07-02T21:53:46.176Z"
-  },
-  {
-    "url": "",
     "slug": "dune-awakening",
     "name": "Dune: Awakening",
     "logo": "",
@@ -8390,22 +7968,6 @@
     "notes": [],
     "storeIds": {},
     "dateChanged": "2024-07-04T11:46:26.398Z"
-  },
-  {
-    "url": "",
-    "slug": "madden-23-for-esl",
-    "name": "Madden 23 (ESL)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "ESL Wire"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-07-09T04:51:10.654Z"
   },
   {
     "url": "",
@@ -8445,45 +8007,6 @@
   },
   {
     "url": "",
-    "slug": "nba-2k23-for-esl",
-    "name": "NBA 2K23 (ESL)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "ESL Wire"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-07-11T17:46:29.333Z"
-  },
-  {
-    "url": "",
-    "slug": "concord",
-    "name": "Concord",
-    "logo": "",
-    "native": false,
-    "status": "Denied",
-    "reference": "",
-    "anticheats": [
-      "Easy Anti-Cheat"
-    ],
-    "updates": [],
-    "notes": [
-      [
-        "Unreleased, explictly unsupported in the Open Beta",
-        null
-      ]
-    ],
-    "storeIds": {
-      "steam": "907630"
-    },
-    "dateChanged": "2024-08-25T21:58:42.016Z"
-  },
-  {
-    "url": "",
     "slug": "bleeding-edge",
     "name": "Bleeding Edge",
     "logo": "",
@@ -8499,22 +8022,6 @@
       "steam": "1189800"
     },
     "dateChanged": "2024-07-14T02:22:06.803Z"
-  },
-  {
-    "url": "",
-    "slug": "madden-24-for-esl",
-    "name": "Madden 24 (ESL)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "ESL Wire"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-07-14T22:31:35.521Z"
   },
   {
     "url": "",
@@ -8631,22 +8138,6 @@
   },
   {
     "url": "",
-    "slug": "brawlhalla-for-esl",
-    "name": "Brawlhalla (ESL)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "ESL Wire"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-07-21T19:19:38.331Z"
-  },
-  {
-    "url": "",
     "slug": "n-age",
     "name": "N-Age",
     "logo": "",
@@ -8757,7 +8248,7 @@
     "dateChanged": "2024-07-31T00:00:00.000Z"
   },
   {
-    "url": "",
+    "url": "https://decimated.net/",
     "slug": "decimated",
     "name": "Decimated",
     "logo": "",
@@ -9130,31 +8621,27 @@
     "anticheats": [
       "VAC"
     ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {
-      "steam": "227100"
-    },
-    "dateChanged": "2024-08-16T04:30:45.890Z"
-  },
-  {
-    "url": "",
-    "slug": "miscreated",
-    "name": "Miscreated",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "VAC",
-      "Easy Anti-Cheat"
+    "updates": [
+      {
+        "name": "Easy Anti-Cheat reintegrated via EOS with Proton support (Update 1.2.7)",
+        "date": "Jun 20, 2026, 1:04 PM UTC",
+        "reference": "https://store.steampowered.com/news/app/299740/view/1835871199309334"
+      }
     ],
-    "updates": [],
-    "notes": [],
+    "notes": [
+      [
+        "Performance on AMD GPUs is generally poor. This also happens on Windows and is not a Linux/Proton-specific issue.",
+        null
+      ],
+      [
+        "Full release notes for the EOS Easy Anti-Cheat reintegration",
+        "https://miscreatedgame.com/patchnotes/"
+      ]
+    ],
     "storeIds": {
       "steam": "299740"
     },
-    "dateChanged": "2024-08-16T04:30:45.891Z"
+    "dateChanged": "2026-06-20T13:04:03.000Z"
   },
   {
     "url": "",
@@ -9697,22 +9184,6 @@
   },
   {
     "url": "",
-    "slug": "infestation-survivor-stories-classic",
-    "name": "Infestation: Survivor Stories Classic",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "PunkBuster"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-09-04T22:34:49.721Z"
-  },
-  {
-    "url": "",
     "slug": "diablo-iii",
     "name": "Diablo® III",
     "logo": "",
@@ -9777,22 +9248,6 @@
     "storeIds": {
       "steam": "991560"
     },
-    "dateChanged": "2024-09-06T20:30:07.639Z"
-  },
-  {
-    "url": "",
-    "slug": "csgo-challengermode",
-    "name": "Counter-Strike: Global Offensive (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
     "dateChanged": "2024-09-06T20:30:07.639Z"
   },
   {
@@ -10011,22 +9466,6 @@
   },
   {
     "url": "",
-    "slug": "cs2-for-challengermode",
-    "name": "Counter-Strike 2 (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-09-16T21:14:19.243Z"
-  },
-  {
-    "url": "",
     "slug": "blacklight-retribution",
     "name": "Blacklight: Retribution",
     "logo": "",
@@ -10060,24 +9499,6 @@
       "steam": "2484250"
     },
     "dateChanged": "2024-09-16T21:14:19.247Z"
-  },
-  {
-    "url": "",
-    "slug": "infestation-world",
-    "name": "Infestation World",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Punkbuster",
-      "Easy Anti-Cheat",
-      "Fredaikis Anti-Cheat"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-09-17T21:14:19.247Z"
   },
   {
     "url": "",
@@ -10374,7 +9795,7 @@
     "dateChanged": "2024-09-22T22:18:43.937Z"
   },
   {
-    "url": "",
+    "url": "https://www.duckside.online/",
     "slug": "duckside",
     "name": "DUCKSIDE",
     "logo": "",
@@ -10385,12 +9806,7 @@
       "Easy Anti-Cheat"
     ],
     "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        ""
-      ]
-    ],
+    "notes": [],
     "storeIds": {
       "steam": "2682580"
     },
@@ -10606,22 +10022,6 @@
   },
   {
     "url": "",
-    "slug": "infestation-survivor-stories-revival",
-    "name": "Infestation: Survivor Stories Revival",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Fredaikis Anti-Cheat"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-09-25T21:16:49.652Z"
-  },
-  {
-    "url": "",
     "slug": "arctic-combat",
     "name": "Arctic Combat",
     "logo": "",
@@ -10689,29 +10089,6 @@
     "dateChanged": "2024-09-25T21:16:49.655Z"
   },
   {
-    "url": "",
-    "slug": "tarisland",
-    "name": "Tarisland",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Anti-Cheat Expert"
-    ],
-    "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "storeIds": {
-      "steam": "3126180"
-    },
-    "dateChanged": "2024-09-25T21:16:49.656Z"
-  },
-  {
     "url": "https://www.breachersvr.com/",
     "slug": "breachers-vr",
     "name": "Breachers",
@@ -10747,22 +10124,6 @@
       "steam": "436520"
     },
     "dateChanged": "2024-11-11T06:05:11.400Z"
-  },
-  {
-    "url": "",
-    "slug": "dying-light-bad-blood",
-    "name": "Dying Light: Bad Blood",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Easy Anti-Cheat"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-09-26T20:38:09.810Z"
   },
   {
     "url": "",
@@ -10921,38 +10282,6 @@
   },
   {
     "url": "",
-    "slug": "csgo-for-esgplay",
-    "name": "Counter-Strike: Global Offensive (ESGPLAY)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-09-26T20:38:09.815Z"
-  },
-  {
-    "url": "",
-    "slug": "the-culling2",
-    "name": "The Culling 2",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Easy Anti-Cheat"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-09-26T20:38:09.815Z"
-  },
-  {
-    "url": "",
     "slug": "ghosts-of-tabor",
     "name": "Ghosts of Tabor",
     "logo": "",
@@ -10964,7 +10293,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "1957780"
+    },
     "dateChanged": "2025-12-11T00:08:55.0000000-05:00"
   },
   {
@@ -10983,24 +10314,6 @@
     "storeIds": {
       "steam": "1881700"
     },
-    "dateChanged": "2024-09-27T20:50:11.625Z"
-  },
-  {
-    "url": "",
-    "slug": "infestation-survivor-stories-2020",
-    "name": "Infestation: Survivor Stories 2020",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "PunkBuster",
-      "Easy Anti-Cheat",
-      "Fredaikis Anti-Cheat"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
     "dateChanged": "2024-09-27T20:50:11.625Z"
   },
   {
@@ -11046,18 +10359,19 @@
     "name": "NAKWON: LAST PARADISE",
     "logo": "",
     "native": false,
-    "status": "Running",
+    "status": "Broken",
     "reference": "",
     "anticheats": [
       "Nexon Game Security"
     ],
-    "updates": [],
-    "notes": [
-      [
-        "Unreleased, Working in the Closed Beta",
-        null
-      ]
+    "updates": [
+      {
+        "name": "Recent playtest seems to have broken support.",
+        "date": "Mar. 01, 2026 0:00UTC",
+        "reference": "https://www.protondb.com/app/2582960"
+      }
     ],
+    "notes": [],
     "storeIds": {
       "steam": "2582960"
     },
@@ -11206,28 +10520,6 @@
   },
   {
     "url": "",
-    "slug": "wild-card-football",
-    "name": "Wild Card Football",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Easy Anti-Cheat"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {
-      "steam": "1206370",
-      "epic": {
-        "namespace": "6fd5e6a8632c499fa2657cf650c96b14",
-        "slug": ""
-      }
-    },
-    "dateChanged": "2024-09-29T21:31:44.677Z"
-  },
-  {
-    "url": "",
     "slug": "scavengers",
     "name": "Scavengers",
     "logo": "",
@@ -11294,22 +10586,6 @@
     "storeIds": {
       "steam": "519190"
     },
-    "dateChanged": "2024-09-29T21:31:44.678Z"
-  },
-  {
-    "url": "",
-    "slug": "tf2-for-challengermode",
-    "name": "Team Fortress 2 (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
     "dateChanged": "2024-09-29T21:31:44.678Z"
   },
   {
@@ -11421,7 +10697,9 @@
         null
       ]
     ],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "2221220"
+    },
     "dateChanged": "2024-10-01T20:31:17.588Z"
   },
   {
@@ -11638,22 +10916,6 @@
   },
   {
     "url": "",
-    "slug": "lol-for-challengermode",
-    "name": "League of Legends (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-01T20:31:17.591Z"
-  },
-  {
-    "url": "",
     "slug": "super-people-2",
     "name": "SUPER PEOPLE 2",
     "logo": "",
@@ -11735,22 +10997,6 @@
       "steam": "242720"
     },
     "dateChanged": "2024-10-02T22:05:44.355Z"
-  },
-  {
-    "url": "",
-    "slug": "fc24-for-faceit",
-    "name": "EA SPORTS™ FC 24 (FACEIT)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "FACEIT"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-02T22:05:44.356Z"
   },
   {
     "url": "",
@@ -12002,22 +11248,6 @@
   },
   {
     "url": "",
-    "slug": "dota2-for-challengermode",
-    "name": "DotA 2 (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-05T16:27:40.511Z"
-  },
-  {
-    "url": "",
     "slug": "z1-br",
     "name": "Z1 Battle Royale",
     "logo": "",
@@ -12100,23 +11330,7 @@
     "dateChanged": "2024-10-05T16:27:40.512Z"
   },
   {
-    "url": "",
-    "slug": "fc25-for-faceit",
-    "name": "EA SPORTS™ FC 25 (FACEIT)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "FACEIT"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-05T16:27:40.512Z"
-  },
-  {
-    "url": "",
+    "url": "https://nte.perfectworld.com/en/",
     "slug": "neverness-to-everness",
     "name": "Neverness to Everness",
     "logo": "",
@@ -12128,8 +11342,9 @@
     ],
     "updates": [
       {
-        "name":"Requires patches to proton for the launcher (use dwproton)",
-        "date": "Apr 29, 2026, 03:00:00 UTC"
+        "name": "Requires patches to proton for the launcher (use dwproton)",
+        "date": "Apr 29, 2026, 03:00:00 UTC",
+        "reference": "https://www.gamingonlinux.com/2026/07/nte-neverness-to-everness-released-on-steam-works-on-steamos-linux-with-a-workaround/"
       }
     ],
     "notes": [],
@@ -12344,22 +11559,6 @@
   },
   {
     "url": "",
-    "slug": "rl-for-challengermode",
-    "name": "Rocket League (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-07T22:48:08.633Z"
-  },
-  {
-    "url": "",
     "slug": "argo",
     "name": "Argo",
     "logo": "",
@@ -12536,7 +11735,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "15120"
+    },
     "dateChanged": "2024-10-10T01:03:28.438Z"
   },
   {
@@ -12556,7 +11757,7 @@
     "dateChanged": "2024-10-10T01:03:28.439Z"
   },
   {
-    "url": "",
+    "url": "https://sao-if-en.bn-ent.net/",
     "slug": "sword-art-online-integral-factor",
     "name": "Sword Art Online: Integral Factor",
     "logo": "",
@@ -12574,7 +11775,7 @@
     "dateChanged": "2024-10-10T01:03:28.439Z"
   },
   {
-    "url": "",
+    "url": "https://projectsparrow.dev/",
     "slug": "project-sparrow",
     "name": "Project Sparrow",
     "logo": "",
@@ -12592,7 +11793,7 @@
     "dateChanged": "2024-10-10T01:03:28.439Z"
   },
   {
-    "url": "",
+    "url": "https://www.bandainamcoent.com/games/super-dragon-ball-heroes-world-mission",
     "slug": "super-dragon-ball-heroes-world-mission",
     "name": "Super Dragon Ball Heroes World Mission",
     "logo": "",
@@ -12685,22 +11886,6 @@
       "steam": "973580"
     },
     "dateChanged": "2024-10-10T01:03:28.440Z"
-  },
-  {
-    "url": "",
-    "slug": "cod-blops3-for-challengermode",
-    "name": "Call of Duty: Black Ops 3 (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-10T01:03:28.331Z"
   },
   {
     "url": "",
@@ -12912,22 +12097,6 @@
     "notes": [],
     "storeIds": {},
     "dateChanged": "2024-10-13T22:38:31.289Z"
-  },
-  {
-    "url": "",
-    "slug": "ggst-for-challengermode",
-    "name": "Guilty Gear: Strive (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-13T22:38:31.290Z"
   },
   {
     "url": "",
@@ -13186,22 +12355,6 @@
   },
   {
     "url": "",
-    "slug": "cs2-for-esgplay",
-    "name": "Counter-Strike 2 (ESGPLAY)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-18T17:04:48.772187-05:00"
-  },
-  {
-    "url": "",
     "slug": "blackshot-revolution",
     "name": "BlackShot Revolution",
     "logo": "",
@@ -13282,7 +12435,7 @@
         "date": "Oct 30, 2025, 0:00 AM GMT",
         "reference": "https://www.ubisoft.com/en-us/game/the-crew/motorfest/news-updates/35DPcha72DbvZFcSFkHP28/season-8-quality-of-life-improvements"
       }
-	],
+    ],
     "notes": [],
     "storeIds": {
       "steam": "2698940"
@@ -13447,22 +12600,6 @@
   },
   {
     "url": "",
-    "slug": "apex-legends-for-challengermode",
-    "name": "Apex Legends (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-18T17:04:48.780170-05:00"
-  },
-  {
-    "url": "",
     "slug": "outlaws-of-the-old-west",
     "name": "Outlaws of the Old West",
     "logo": "",
@@ -13549,45 +12686,28 @@
     "dateChanged": "2024-10-18T17:04:48.781171-05:00"
   },
   {
-    "url": " Speculative",
-    "slug": "dominance",
-    "name": "Dominance",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Easy Anti-Cheat"
-    ],
-    "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "storeIds": {
-      "steam": "2175780"
-    },
-    "dateChanged": "2024-10-18T17:04:48.781171-05:00"
-  },
-  {
     "url": "",
     "slug": "project-zero",
     "name": "Project Zero",
     "logo": "",
-    "native": false,
-    "status": "Broken",
+    "native": true,
+    "status": "Supported",
     "reference": "",
     "anticheats": [
       "Easy Anti-Cheat"
     ],
-    "updates": [],
+    "updates": [
+      {
+        "name": "Added Linux Native Version",
+        "date": "Nov 17, 2026, 17:19 PM GMT+3",
+        "reference": "https://store.steampowered.com/news/app/2257910?updates=true&emclan=103582791472927245&emgid=678501080802265981"
+      }
+    ],
     "notes": [],
     "storeIds": {
       "steam": "2257910"
     },
-    "dateChanged": "2024-10-18T17:04:48.781171-05:00"
+    "dateChanged": "2026-12-17T17:19:48.781171+03:00"
   },
   {
     "url": "",
@@ -13677,22 +12797,6 @@
   },
   {
     "url": "",
-    "slug": "teamfight-tactics-for-challengermode",
-    "name": "Teamfight Tactics (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-18T17:04:48.783181-05:00"
-  },
-  {
-    "url": "",
     "slug": "zula",
     "name": "Zula Global",
     "logo": "",
@@ -13728,23 +12832,7 @@
     "dateChanged": "2024-10-27T21:09:55.732Z"
   },
   {
-    "url": "",
-    "slug": "rusty-hearts",
-    "name": "Rusty Hearts",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "X-Trap"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-18T17:04:48.785172-05:00"
-  },
-  {
-    "url": "",
+    "url": "https://dbg-squadra.bn-ent.net/en-us",
     "slug": "dragon-ball-project-multi",
     "name": "DRAGON BALL PROJECT:Multi",
     "logo": "",
@@ -13757,15 +12845,17 @@
     "updates": [],
     "notes": [
       [
-        "Unreleased, Working in Closed Beta Test.",
-        null
+        "Change name from Project:Multi to Gekishin Squadra",
+        "https://www.siliconera.com/dragon-ball-project-multi-becomes-gekishin-squadra-ahead-of-network-test/"
       ]
     ],
-    "storeIds": {},
+    "storeIds": {
+	"steam": "2072560"
+},
     "dateChanged": "2024-10-18T17:04:48.785172-05:00"
   },
   {
-    "url": "",
+    "url": "https://www.contractorsvr.com/",
     "slug": "contractors-showdown",
     "name": "Contractors Showdown",
     "logo": "",
@@ -13773,11 +12863,13 @@
     "status": "Broken",
     "reference": "",
     "anticheats": [
-      "Easy Anti-Cheat"
+      "BattlEye"
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+	"steam": "2719160"
+},
     "dateChanged": "2024-10-19T23:30:33.391Z"
   },
   {
@@ -13867,22 +12959,6 @@
       "steam": "1419640"
     },
     "dateChanged": "2024-10-19T23:30:33.394Z"
-  },
-  {
-    "url": "",
-    "slug": "fc24-for-challengermode",
-    "name": "EA Sports FC™ 24 (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-20T20:59:10.996Z"
   },
   {
     "url": "",
@@ -14043,22 +13119,6 @@
   },
   {
     "url": "",
-    "slug": "wc3-for-challengermode",
-    "name": "WarCraft III (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-21T16:34:58.628671-05:00"
-  },
-  {
-    "url": "",
     "slug": "grand-theft-auto-vi",
     "name": "Grand Theft Auto VI",
     "logo": "",
@@ -14169,22 +13229,6 @@
   },
   {
     "url": "",
-    "slug": "smite-for-challengermode",
-    "name": "SMITE (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-22T16:28:22.252564-05:00"
-  },
-  {
-    "url": "",
     "slug": "x-beat",
     "name": "X-beat",
     "logo": "",
@@ -14200,7 +13244,7 @@
     "dateChanged": "2024-10-22T16:28:22.252564-05:00"
   },
   {
-    "url": "",
+    "url": "https://www.ea.com/games/f1/f1-25",
     "slug": "formula1-25",
     "name": "F1® 25",
     "logo": "",
@@ -14211,13 +13255,14 @@
       "EA anticheat"
     ],
     "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "storeIds": {},
+    "notes": [],
+    "storeIds": {
+      "steam": "3059520",
+      "epic": {
+        "slug": "f1-25-0729b0",
+        "namespace": "f1-25-0729b0"
+      }
+    },
     "dateChanged": "2024-10-22T16:28:22.252564-05:00"
   },
   {
@@ -14226,8 +13271,8 @@
     "name": "Midnight Guns",
     "logo": "",
     "native": false,
-    "status": "Broken",
-    "reference": "",
+    "status": "Running",
+    "reference": "https://www.protondb.com/app/1877600#9igQu_oFBv",
     "anticheats": [
       "Easy Anti-Cheat"
     ],
@@ -14329,22 +13374,6 @@
   },
   {
     "url": "",
-    "slug": "krunker-for-challengermode",
-    "name": "Krunker (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-23T15:17:30.184123-05:00"
-  },
-  {
-    "url": "",
     "slug": "war-rock2",
     "name": "War Rock 2",
     "logo": "",
@@ -14361,7 +13390,9 @@
         null
       ]
     ],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "2883390"
+    },
     "dateChanged": "2024-10-23T15:17:30.184123-05:00"
   },
   {
@@ -14746,22 +13777,6 @@
   },
   {
     "url": "",
-    "slug": "farlight84-for-challengermode",
-    "name": "Farlight 84 (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-24T16:01:34.373167-05:00"
-  },
-  {
-    "url": "",
     "slug": "ace-online",
     "name": "ACE Online",
     "logo": "",
@@ -14788,12 +13803,7 @@
       "EA anticheat"
     ],
     "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
+    "notes": [],
     "storeIds": {
       "steam": "3230400"
     },
@@ -14812,12 +13822,12 @@
       "AnyBrain"
     ],
     "updates": [
-	  {
+      {
         "name": "Denied in playtest",
         "date": "Sep 18, 2025, 0:00 AM GMT",
         "reference": "https://imgur.com/a/znTffem"
       }
-	],
+    ],
     "notes": [],
     "storeIds": {
       "steam": "2705130"
@@ -14959,22 +13969,6 @@
       "steam": "369200"
     },
     "dateChanged": "2024-10-24T16:01:34.374167-05:00"
-  },
-  {
-    "url": "",
-    "slug": "fc25-for-challengermode",
-    "name": "EA Sports FC™ 25 (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-25T16:23:49.395560-05:00"
   },
   {
     "url": "",
@@ -15342,22 +14336,6 @@
   },
   {
     "url": "",
-    "slug": "ow2-for-challengermode",
-    "name": "Overwatch 2 (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-25T18:05:16.947229-05:00"
-  },
-  {
-    "url": "",
     "slug": "propnight",
     "name": "Propnight",
     "logo": "",
@@ -15372,22 +14350,6 @@
     "storeIds": {
       "steam": "1743770"
     },
-    "dateChanged": "2024-10-25T18:05:16.947229-05:00"
-  },
-  {
-    "url": "",
-    "slug": "lost-ark-for-challengermode",
-    "name": "Lost Ark (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
     "dateChanged": "2024-10-25T18:05:16.947229-05:00"
   },
   {
@@ -15808,40 +14770,6 @@
   },
   {
     "url": "",
-    "slug": "diabotical-for-challengermode",
-    "name": "Diabotical (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-26T16:25:55.482594-05:00"
-  },
-  {
-    "url": "",
-    "slug": "survarium",
-    "name": "Survarium",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "BattlEye"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {
-      "steam": "355840"
-    },
-    "dateChanged": "2024-10-26T16:25:55.482594-05:00"
-  },
-  {
-    "url": "",
     "slug": "need-for-speed-mobile",
     "name": "Need For Speed Mobile",
     "logo": "",
@@ -15878,22 +14806,17 @@
     "name": "MotoGP™25",
     "logo": "",
     "native": false,
-    "status": "Broken",
-    "reference": "",
+    "status": "Running",
+    "reference": "https://www.protondb.com/app/3077390#3HQaLxQsjK",
     "anticheats": [
       "Easy Anti-Cheat"
     ],
     "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
+    "notes": [],
     "storeIds": {
       "steam": "3077390"
     },
-    "dateChanged": "2024-10-26T16:25:55.483594-05:00"
+    "dateChanged": "2026-10-26T00:00:00.483594-05:00"
   },
   {
     "url": "",
@@ -16151,22 +15074,6 @@
   },
   {
     "url": "",
-    "slug": "quake-3-arena-for-challengermode",
-    "name": "Quake 3 Arena (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-26T16:25:55.485593-05:00"
-  },
-  {
-    "url": "",
     "slug": "sos",
     "name": "SOS",
     "logo": "",
@@ -16216,28 +15123,7 @@
     "dateChanged": "2024-10-26T16:25:55.486593-05:00"
   },
   {
-    "url": "",
-    "slug": "byte-breakers",
-    "name": "Byte Breakers",
-    "logo": "",
-    "native": false,
-    "status": "Running",
-    "reference": "",
-    "anticheats": [
-      "Easy Anti-Cheat"
-    ],
-    "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "storeIds": {},
-    "dateChanged": "2024-10-27T16:28:12.858704-05:00"
-  },
-  {
-    "url": "",
+    "url": "https://vigorgame.com/",
     "slug": "vigor",
     "name": "Vigor",
     "logo": "",
@@ -16486,22 +15372,6 @@
   },
   {
     "url": "",
-    "slug": "naraka-bladepoint-for-challengermode",
-    "name": "Naraka: Bladepoint (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-27T16:28:12.861702-05:00"
-  },
-  {
-    "url": "",
     "slug": "islands-of-nyne-battle-royale",
     "name": "Islands of Nyne: Battle Royale",
     "logo": "",
@@ -16549,29 +15419,6 @@
     "notes": [],
     "storeIds": {
       "steam": "560380"
-    },
-    "dateChanged": "2024-10-27T16:28:12.861702-05:00"
-  },
-  {
-    "url": "",
-    "slug": "contenders-arena",
-    "name": "Contenders: Arena",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Easy Anti-Cheat"
-    ],
-    "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "storeIds": {
-      "steam": "2445510"
     },
     "dateChanged": "2024-10-27T16:28:12.861702-05:00"
   },
@@ -16772,22 +15619,6 @@
   },
   {
     "url": "",
-    "slug": "mechabellum-for-challengermode",
-    "name": "Mechabellum (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-28T10:56:10.341050-05:00"
-  },
-  {
-    "url": "",
     "slug": "mirror-war",
     "name": "Mirror War",
     "logo": "",
@@ -16809,18 +15640,19 @@
     "logo": "",
     "native": false,
     "status": "Running",
-    "reference": "",
+    "reference": "https://www.protondb.com/app/1430190#xKonou-gH5",
     "anticheats": [
-      "VAC"
+      "Easy Anti-Cheat"
     ],
     "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "storeIds": {},
+    "notes": [],
+    "storeIds": {
+      "steam": "1430190",
+      "epic": {
+        "slug": "killing-floor-3",
+        "namespace": "killing-floor-3"
+      }
+    },
     "dateChanged": "2024-10-28T10:56:10.341050-05:00"
   },
   {
@@ -17001,40 +15833,6 @@
   },
   {
     "url": "",
-    "slug": "pubg-bg-for-challengermode",
-    "name": "PUBG: Battlegrounds (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-29T18:06:44.603277-05:00"
-  },
-  {
-    "url": "",
-    "slug": "the-cycle-frontier",
-    "name": "The Cycle: Frontier",
-    "logo": "",
-    "native": false,
-    "status": "Running",
-    "reference": "",
-    "anticheats": [
-      "BattlEye"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {
-      "steam": "1600360"
-    },
-    "dateChanged": "2024-10-29T18:06:44.603277-05:00"
-  },
-  {
-    "url": "",
     "slug": "club-audition",
     "name": "Club Audition",
     "logo": "",
@@ -17048,29 +15846,6 @@
     "notes": [],
     "storeIds": {},
     "dateChanged": "2024-10-29T18:06:44.603277-05:00"
-  },
-  {
-    "url": "",
-    "slug": "space-gears",
-    "name": "Space Gears",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "BattlEye"
-    ],
-    "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "storeIds": {
-      "steam": "2302770"
-    },
-    "dateChanged": "2024-10-29T18:06:44.604277-05:00"
   },
   {
     "url": "",
@@ -17245,22 +16020,6 @@
     "dateChanged": "2024-10-29T18:06:44.607277-05:00"
   },
   {
-    "url": "",
-    "slug": "forts-for-challengermode",
-    "name": "Forts (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-30T17:48:27.614771-05:00"
-  },
-  {
     "url": "www.dragona.online",
     "slug": "dragona",
     "name": "Dragona",
@@ -17288,12 +16047,7 @@
       "Easy Anti-Cheat"
     ],
     "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
+    "notes": [],
     "storeIds": {
       "steam": "1908530"
     },
@@ -17470,22 +16224,6 @@
   },
   {
     "url": "",
-    "slug": "hearthstone-for-challengermode",
-    "name": "Hearthstone (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-30T17:48:27.616768-05:00"
-  },
-  {
-    "url": "",
     "slug": "deathgarden-bloodharvest",
     "name": "Deathgarden: Bloodharvest",
     "logo": "",
@@ -17517,27 +16255,6 @@
     "notes": [],
     "storeIds": {},
     "dateChanged": "2024-10-30T17:48:27.617777-05:00"
-  },
-  {
-    "url": "",
-    "slug": "island-games",
-    "name": "Island games",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Easy Anti-Cheat"
-    ],
-    "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "storeIds": {},
-    "dateChanged": "2024-10-31T15:26:18.102631-05:00"
   },
   {
     "url": "",
@@ -17714,23 +16431,7 @@
     "dateChanged": "2024-10-31T15:26:18.104637-05:00"
   },
   {
-    "url": "",
-    "slug": "the-finals-for-challengermode",
-    "name": "The Finals (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-10-31T15:26:18.104637-05:00"
-  },
-  {
-    "url": "",
+    "url": "https://arena.tarkov.com/",
     "slug": "escape-from-tarkov-arena",
     "name": "Escape from Tarkov: Arena",
     "logo": "",
@@ -17759,29 +16460,6 @@
     "updates": [],
     "notes": [],
     "storeIds": {},
-    "dateChanged": "2024-10-31T15:26:18.105628-05:00"
-  },
-  {
-    "url": "",
-    "slug": "shaiya",
-    "name": "shaiya",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "VAC"
-    ],
-    "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "storeIds": {
-      "steam": "2690190"
-    },
     "dateChanged": "2024-10-31T15:26:18.105628-05:00"
   },
   {
@@ -17937,22 +16615,6 @@
     "notes": [],
     "storeIds": {},
     "dateChanged": "2024-11-01T15:44:02.211480-05:00"
-  },
-  {
-    "url": "",
-    "slug": "smite2-for-challengermode",
-    "name": "SMITE 2 (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-11-01T15:44:02.212468-05:00"
   },
   {
     "url": "",
@@ -18129,22 +16791,6 @@
   },
   {
     "url": "",
-    "slug": "lost-light-for-challengermode",
-    "name": "Lost Light (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-11-03T15:08:08.654851-06:00"
-  },
-  {
-    "url": "",
     "slug": "luna-online",
     "name": "Luna Online",
     "logo": "",
@@ -18166,21 +16812,16 @@
     "logo": "",
     "native": false,
     "status": "Denied",
-    "reference": "",
+    "reference": "https://help.marathonthegame.com/hc/en-us/community/posts/46686059960596-Unable-to-Launch-on-Linux",
     "anticheats": [
       "BattlEye"
     ],
     "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
+    "notes": [],
     "storeIds": {
       "steam": "3065800"
     },
-    "dateChanged": "2024-11-03T15:08:08.654851-06:00"
+    "dateChanged": "2026-12-17T20:42:08+03:00"
   },
   {
     "url": "",
@@ -18286,22 +16927,6 @@
   },
   {
     "url": "",
-    "slug": "iracing-for-challengermode",
-    "name": "iRacing (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-11-03T15:08:08.656851-06:00"
-  },
-  {
-    "url": "",
     "slug": "battalion-1944",
     "name": "Battalion 1944",
     "logo": "",
@@ -18332,29 +16957,6 @@
     "notes": [],
     "storeIds": {},
     "dateChanged": "2024-11-03T15:08:08.656851-06:00"
-  },
-  {
-    "url": "",
-    "slug": "sparkball",
-    "name": "Sparkball",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Easy Anti-Cheat"
-    ],
-    "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "storeIds": {
-      "steam": "672890"
-    },
-    "dateChanged": "2024-11-03T15:08:08.657851-06:00"
   },
   {
     "url": "",
@@ -18429,22 +17031,6 @@
   },
   {
     "url": "",
-    "slug": "moonbreaker-for-challengermode",
-    "name": "Moonbreaker (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-11-03T15:08:08.658853-06:00"
-  },
-  {
-    "url": "",
     "slug": "zula-europe",
     "name": "Zula Europe",
     "logo": "",
@@ -18476,9 +17062,9 @@
     "dateChanged": "2024-11-03T15:08:08.658853-06:00"
   },
   {
-    "url": "",
-    "slug": "sand",
-    "name": "SAND",
+    "url": "https://sand-game.com/",
+    "slug": "sand-raiders-of-sophie",
+    "name": "SAND: Raiders of Sophie",
     "logo": "",
     "native": false,
     "status": "Running",
@@ -18487,14 +17073,11 @@
       "Easy Anti-Cheat"
     ],
     "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "storeIds": {},
-    "dateChanged": "2024-11-03T15:08:08.658853-06:00"
+    "notes": [],
+    "storeIds": {
+      "steam": "1431300"
+    },
+    "dateChanged": "2026-12-17T20:50:08+03:00"
   },
   {
     "url": "",
@@ -18599,22 +17182,6 @@
     "notes": [],
     "storeIds": {},
     "dateChanged": "2024-11-03T15:08:08.659850-06:00"
-  },
-  {
-    "url": "",
-    "slug": "warhammer-age-of-sigmar-realms-of-ruin-for-challengermode",
-    "name": "Warhammer Age of Sigmar: Realms of Ruin (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-11-04T15:07:58.773886-06:00"
   },
   {
     "url": "",
@@ -18773,22 +17340,6 @@
   },
   {
     "url": "",
-    "slug": "warcraft-iii-reforged-for-challengermode",
-    "name": "WarCraft III: Reforged (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-11-04T15:07:58.776886-06:00"
-  },
-  {
-    "url": "",
     "slug": "talesweaver",
     "name": "Talesweaver",
     "logo": "",
@@ -18929,22 +17480,6 @@
   },
   {
     "url": "",
-    "slug": "fangs-for-challengermode",
-    "name": "Fangs (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-11-10T23:20:07.486705-06:00"
-  },
-  {
-    "url": "",
     "slug": "mumu-player",
     "name": "MuMu Player",
     "logo": "",
@@ -18992,22 +17527,6 @@
     "notes": [],
     "storeIds": {},
     "dateChanged": "2024-11-10T23:20:07.486705-06:00"
-  },
-  {
-    "url": "",
-    "slug": "pubg-lite",
-    "name": "PUBG Lite",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Uncheater"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-11-10T23:20:07.487700-06:00"
   },
   {
     "url": "",
@@ -19113,27 +17632,6 @@
     "notes": [],
     "storeIds": {},
     "dateChanged": "2024-11-10T23:20:07.487700-06:00"
-  },
-  {
-    "url": "",
-    "slug": "luniaz-global",
-    "name": "Lunia Z Global",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "nProtect GameGuard"
-    ],
-    "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "storeIds": {},
-    "dateChanged": "2024-11-10T23:20:07.488699-06:00"
   },
   {
     "url": "",
@@ -19255,22 +17753,6 @@
     "storeIds": {
       "steam": "419520"
     },
-    "dateChanged": "2024-11-10T23:20:07.489698-06:00"
-  },
-  {
-    "url": "",
-    "slug": "infinity-wars-classic-for-challengermode",
-    "name": "Infinity Wars Classic (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
     "dateChanged": "2024-11-10T23:20:07.489698-06:00"
   },
   {
@@ -19431,22 +17913,6 @@
   },
   {
     "url": "",
-    "slug": "unreal-tournament-2004-for-challengermode",
-    "name": "Unreal Tournament 2004 (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-11-10T23:20:07.491700-06:00"
-  },
-  {
-    "url": "",
     "slug": "woori-ongame",
     "name": "Woori Ongame",
     "logo": "",
@@ -19458,27 +17924,6 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-11-10T23:20:07.491700-06:00"
-  },
-  {
-    "url": "",
-    "slug": "cabbageball",
-    "name": "CabbageBall",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Easy Anti-Cheat"
-    ],
-    "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
     "storeIds": {},
     "dateChanged": "2024-11-10T23:20:07.491700-06:00"
   },
@@ -19586,22 +18031,6 @@
   },
   {
     "url": "",
-    "slug": "war-thunder-for-challengermode",
-    "name": "War Thunder (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-11-10T23:20:07.494700-06:00"
-  },
-  {
-    "url": "",
     "slug": "dizzel",
     "name": "Dizzel",
     "logo": "",
@@ -19615,27 +18044,6 @@
     "notes": [],
     "storeIds": {},
     "dateChanged": "2024-11-10T23:20:07.494700-06:00"
-  },
-  {
-    "url": "",
-    "slug": "mu-legend-evo",
-    "name": "MU Legend: EVO",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "nProtect GameGuard"
-    ],
-    "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "storeIds": {},
-    "dateChanged": "2024-11-10T23:20:07.495701-06:00"
   },
   {
     "url": "",
@@ -19704,7 +18112,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "2229260"
+    },
     "dateChanged": "2024-11-10T23:20:07.495701-06:00"
   },
   {
@@ -19720,7 +18130,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "3929740"
+    },
     "dateChanged": "2024-11-10T23:20:07.495701-06:00"
   },
   {
@@ -19757,29 +18169,6 @@
   },
   {
     "url": "",
-    "slug": "velev",
-    "name": "Velev",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Easy Anti-Cheat"
-    ],
-    "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "storeIds": {
-      "steam": "2790930"
-    },
-    "dateChanged": "2024-11-18T16:33:32.398149-06:00"
-  },
-  {
-    "url": "",
     "slug": "divine-knockout",
     "name": "Divine Knockout (DKO)",
     "logo": "",
@@ -19791,7 +18180,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "1294660"
+    },
     "dateChanged": "2024-11-18T16:33:32.400615-06:00"
   },
   {
@@ -19888,22 +18279,21 @@
     "name": "ArcheAge Chronicles",
     "logo": "",
     "native": false,
-    "status": "Broken",
-    "reference": "",
+    "status": "Running",
+    "reference": "https://www.protondb.com/app/3218230#lUWaAJoE66",
     "anticheats": [
       "XIGNCODE3"
     ],
     "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
+    "notes": [],
     "storeIds": {
-      "steam": "3218230"
+      "steam": "3218230",
+      "epic": {
+        "slug": "archeage-chronicles-0b2ba9",
+        "namespace": "archeage-chronicles-0b2ba9"
+      }
     },
-    "dateChanged": "2024-11-18T16:33:32.410612-06:00"
+    "dateChanged": "2026-12-17T20:58:00+03:00"
   },
   {
     "url": "",
@@ -20106,45 +18496,6 @@
     "dateChanged": "2024-11-18T16:33:32.417612-06:00"
   },
   {
-    "url": "",
-    "slug": "world-of-warcraft-for-challengermode",
-    "name": "World of Warcraft (ChallengerMode)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Arkos"
-    ],
-    "updates": [],
-    "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-11-18T16:33:32.418633-06:00"
-  },
-  {
-    "url": "",
-    "slug": "voids-adrift",
-    "name": "Voids Adrift",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Easy Anti-Cheat"
-    ],
-    "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "storeIds": {
-      "steam": "1123160"
-    },
-    "dateChanged": "2024-11-18T16:33:32.418633-06:00"
-  },
-  {
     "url": "https://gameoffthegrid.com/",
     "slug": "off-the-grid",
     "name": "Off The Grid",
@@ -20199,7 +18550,7 @@
     "dateChanged": "2024-11-18T16:33:32.421148-06:00"
   },
   {
-    "url": "",
+    "url": "https://wonderkingonline.com/",
     "slug": "wonderking",
     "name": "Wonderking",
     "logo": "",
@@ -20211,7 +18562,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "3825780"
+    },
     "dateChanged": "2024-11-18T16:33:32.421148-06:00"
   },
   {
@@ -20229,29 +18582,6 @@
     "notes": [],
     "storeIds": {
       "steam": "805110"
-    },
-    "dateChanged": "2024-11-18T16:33:32.424149-06:00"
-  },
-  {
-    "url": "",
-    "slug": "stormdivers",
-    "name": "Stormdivers",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Easy Anti-Cheat"
-    ],
-    "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "storeIds": {
-      "steam": "883120"
     },
     "dateChanged": "2024-11-18T16:33:32.424149-06:00"
   },
@@ -20336,48 +18666,6 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
-    "dateChanged": "2024-11-18T16:33:32.427172-06:00"
-  },
-  {
-    "url": "",
-    "slug": "archon-24",
-    "name": "Archon 24",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Easy Anti-Cheat"
-    ],
-    "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "storeIds": {},
-    "dateChanged": "2024-11-18T16:33:32.427172-06:00"
-  },
-  {
-    "url": "",
-    "slug": "archon-og",
-    "name": "Archon OG",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Easy Anti-Cheat"
-    ],
-    "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
     "storeIds": {},
     "dateChanged": "2024-11-18T16:33:32.427172-06:00"
   },
@@ -20485,7 +18773,9 @@
         null
       ]
     ],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "1149450"
+    },
     "dateChanged": "2024-11-18T16:33:32.429148-06:00"
   },
   {
@@ -20541,7 +18831,7 @@
     "dateChanged": "2024-11-18T16:33:32.431148-06:00"
   },
   {
-    "url": "",
+    "url": "https://www.playdragonsaga.com/",
     "slug": "dragon-saga",
     "name": "Dragon Saga",
     "logo": "",
@@ -20586,17 +18876,17 @@
       "Easy Anti-Cheat"
     ],
     "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "storeIds": {},
-    "dateChanged": "2024-11-18T16:33:32.431148-06:00"
+    "notes": [],
+    "storeIds": {
+      "epic": {
+        "slug": "rf-online-next-fa5a7b",
+        "namespace": "rf-online-next-fa5a7b"
+      }
+    },
+    "dateChanged": "2026-12-17T21:06:32+03:00"
   },
   {
-    "url": "",
+    "url": "https://www.bandainamcoent.com/games/sword-art-online-last-recollection",
     "slug": "sword-art-online-last-recollection",
     "name": "Sword Art Online Last Recollection",
     "logo": "",
@@ -20781,7 +19071,8 @@
       "epic": {
         "namespace": "b6ab3ae326064cd0884d7df16f69b9cb",
         "slug": "infinity-nikki-71fc64"
-      }
+      },
+      "steam": "3164330"
     },
     "slug": "infinity-nikki",
     "dateChanged": "2024-12-06T02:30:00.000Z"
@@ -20808,7 +19099,7 @@
     "dateChanged": "2025-05-26T17:07:53.0000000-04:00"
   },
   {
-    "url": "",
+    "url": "https://nba.2k.com/2k25/",
     "slug": "nba-2k25",
     "name": "NBA 2K25",
     "logo": "",
@@ -20826,7 +19117,7 @@
     "dateChanged": "2025-05-29T18:34:45.0000000-04:00"
   },
   {
-    "url": "",
+    "url": "https://en.bandainamcoent.eu/elden-ring/elden-ring-nightreign",
     "slug": "elden-ring-nightreign",
     "name": "Elden Ring: Nightreign",
     "logo": "",
@@ -20873,12 +19164,8 @@
     ],
     "notes": [
       [
-        "On early Wine-Staging 10.5+ builds, some engine elements, such as video media playback, are broken.",
-        ""
-      ],
-      [
-        "Proton 10.x series lacks the patches to run R:1999 for now.",
-        null
+        "Users recommend dw-proton over proton-ge",
+	"https://www.protondb.com/app/3092660#ewI19xZvfh"
       ]
     ],
     "updates": [
@@ -20943,7 +19230,7 @@
     "dateChanged": "2025-06-17T15:16:34.0000000-04:00"
   },
   {
-    "url": "",
+    "url": "https://carx-online.com/",
     "name": "CarX Street",
     "logo": "",
     "native": false,
@@ -20954,30 +19241,11 @@
     ],
     "notes": [],
     "updates": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "1114150"
+    },
     "slug": "carx-street",
     "dateChanged": "2025-12-11T00:31:12.0000000-05:00"
-  },
-  {
-    "url": "",
-    "slug": "warcos2",
-    "name": "Warcos 2",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Easy Anti-Cheat"
-    ],
-    "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "storeIds": {},
-    "dateChanged": "2025-07-05T22:26:53.452Z"
   },
   {
     "url": "",
@@ -21028,7 +19296,7 @@
     "dateChanged": "2025-07-08T10:19:57.0000000-04:00"
   },
   {
-    "url": "",
+    "url": "https://dayofdragons.com/",
     "name": "Day of Dragons",
     "logo": "",
     "native": false,
@@ -21046,53 +19314,43 @@
     "dateChanged": "2025-07-09T23:53:29.0000000-04:00"
   },
   {
-    "url": "",
-    "name": "Sonic Rumble",
+    "url": "https://sonicrumble.sega.com/en/",
+    "name": "Sonic Rumble Party",
     "logo": "",
     "native": false,
-    "status": "Broken",
-    "reference": "",
+    "status": "Running",
+    "reference": "https://www.gamingonlinux.com/2025/11/sonic-rumble-has-arrived-on-steam-and-works-on-linux-steam-deck/",
     "anticheats": [
       "Uncheater"
     ],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
+    "notes": [],
     "updates": [],
     "storeIds": {
       "steam": "2951690"
     },
     "slug": "sonic-rumble",
-    "dateChanged": "2025-07-10T23:58:07.0000000-04:00"
+    "dateChanged": "2026-12-17T21:12:07.0000000+03:00"
   },
   {
     "url": "",
     "name": "Black Stigma",
     "logo": "",
     "native": false,
-    "status": "Broken",
-    "reference": "",
+    "status": "Running",
+    "reference": "https://www.protondb.com/app/1277530#5VtvbOBo13",
     "anticheats": [
       "Cheat Blocker"
     ],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
+    "notes": [],
     "updates": [],
     "storeIds": {
       "steam": "1277530"
     },
     "slug": "black-stigma",
-    "dateChanged": "2025-07-11T18:36:32.0000000-04:00"
+    "dateChanged": "2026-12-21T16:30:32.0000000+03:00"
   },
   {
-    "url": "",
+    "url": "https://umamusume.com/",
     "name": "Umamusume: Pretty Derby",
     "logo": "",
     "native": false,
@@ -21175,7 +19433,11 @@
     "updates": [],
     "notes": [],
     "storeIds": {
-      "steam": "2807960"
+      "steam": "2807960",
+      "epic": {
+        "namespace": "battlefield-6",
+        "slug": "battlefield-6"
+      }
     },
     "dateChanged": "2025-07-16T20:26:00.0000000-04:00"
   },
@@ -21203,7 +19465,7 @@
     "dateChanged": "2025-07-19T23:51:36.0000000-04:00"
   },
   {
-    "url": "",
+    "url": "https://www.swordofjustice.com/na/index.html#/",
     "slug": "sword-of-justice",
     "name": "Sword of Justice",
     "logo": "",
@@ -21215,7 +19477,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "2782500"
+    },
     "dateChanged": "2025-07-20T23:28:51.0000000-04:00"
   },
   {
@@ -21233,27 +19497,6 @@
     "notes": [],
     "storeIds": {},
     "dateChanged": "2025-07-21T23:43:03.0000000-04:00"
-  },
-  {
-    "url": "https://thefinals.qq.com",
-    "slug": "the-finals-china",
-    "name": "The Finals (CN)",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Anti-Cheat Expert"
-    ],
-    "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "storeIds": {},
-    "dateChanged": "2025-07-23T13:02:30.0000000-04:00"
   },
   {
     "url": "https://ubisoft.com/en-us/game/rainbow-six/siege",
@@ -21334,29 +19577,6 @@
     "dateChanged": "2025-12-11T00:52:52.0000000-05:00"
   },
   {
-    "slug": "blade-and-soul-heroes",
-    "url": "",
-    "name": "Blade & Soul Heroes",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Anti-Cheat Solution"
-    ],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "updates": [],
-    "storeIds": {
-      "steam": "3616890"
-    },
-    "dateChanged": "2025-08-09T21:50:32.0000000-04:00"
-  },
-  {
     "slug": "blue-archive",
     "url": "",
     "name": "Blue Archive",
@@ -21411,9 +19631,9 @@
     "dateChanged": "2025-08-10T16:48:11.0000000-04:00"
   },
   {
-    "slug": "project-wraith",
+    "slug": "wraith-ops",
     "url": "",
-    "name": "Project Wraith",
+    "name": "WRAITH OPS",
     "logo": "",
     "native": false,
     "status": "Broken",
@@ -21428,7 +19648,9 @@
       ]
     ],
     "updates": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "950660"
+    },
     "dateChanged": "2025-08-10T16:49:09.0000000-04:00"
   },
   {
@@ -21451,7 +19673,7 @@
   },
   {
     "slug": "open-fortress",
-    "url": "",
+    "url": "https://openfortress.fun/",
     "name": "Open Fortress",
     "logo": "",
     "native": false,
@@ -21467,7 +19689,9 @@
       ]
     ],
     "updates": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "3561320"
+    },
     "dateChanged": "2025-08-10T16:51:24.0000000-04:00"
   },
   {
@@ -21489,7 +19713,7 @@
     "dateChanged": "2025-08-10T16:52:03.0000000-04:00"
   },
   {
-    "url": "",
+    "url": "https://www.callofduty.com/en/store/games/blackops7",
     "slug": "cod-blackops7",
     "name": "Call of Duty: Black Ops 7",
     "logo": "",
@@ -21500,19 +19724,14 @@
       "Ricochet"
     ],
     "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
+    "notes": [],
     "storeIds": {
       "steam": "3606480"
     },
     "dateChanged": "2025-11-08T23:40:22.0000000-05:00"
   },
   {
-    "url": "",
+    "url": "https://www.ea.com/games/skate",
     "slug": "skate.",
     "name": "skate.",
     "logo": "",
@@ -21524,11 +19743,17 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "3354750",
+      "epic": {
+        "namespace": "skate-2ddbd6",
+        "slug": "skate-2ddbd6"
+      }
+    },
     "dateChanged": "2025-12-11T00:11:04.0000000-05:00"
   },
   {
-    "url": "",
+    "url": "https://store.dreamhaven.com/wildgate",
     "slug": "wildgate",
     "name": "Wildgate",
     "logo": "",
@@ -21577,7 +19802,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "323470"
+    },
     "dateChanged": "2025-12-11T00:56:55.0000000-05:00"
   },
   {
@@ -21602,20 +19829,21 @@
     "name": "Last Flag",
     "logo": "",
     "native": false,
-    "status": "Broken",
-    "reference": "",
+    "status": "Running",
+    "reference": "https://www.protondb.com/app/2721340#bcUS8ITym_",
     "anticheats": [
       "Easy Anti-Cheat"
     ],
     "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "storeIds": {},
-    "dateChanged": "2025-12-11T13:51:13.862133-05:00"
+    "notes": [],
+    "storeIds": {
+      "steam": "2721340",
+      "epic": {
+        "slug": "last-flag-ec8a73",
+        "namespace": "last-flag-ec8a73"
+      }
+    },
+    "dateChanged": "2026-12-21T16:32:00.+03:00"
   },
   {
     "url": "",
@@ -21687,20 +19915,17 @@
     "name": "Vindictus: Defying Fate",
     "logo": "",
     "native": false,
-    "status": "Broken",
-    "reference": "",
+    "status": "Running",
+    "reference": "https://www.protondb.com/app/2814860#mRWqzS8UmV",
     "anticheats": [
       "Nexon Game Security"
     ],
     "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "storeIds": {},
-    "dateChanged": "2025-12-15T11:14:48.882623-05:00"
+    "notes": [],
+    "storeIds": {
+      "steam": "2814860"
+    },
+    "dateChanged": "2026-12-21T16:30:00.882623+03:00"
   },
   {
     "url": "",
@@ -21763,7 +19988,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "4195600"
+    },
     "dateChanged": "2025-12-15T11:14:48.882623-05:00"
   },
   {
@@ -21778,13 +20005,10 @@
       "Anti-Cheat Expert"
     ],
     "updates": [],
-    "notes": [
-      [
-        "Unreleased, Speculative",
-        null
-      ]
-    ],
-    "storeIds": {},
+    "notes": [],
+    "storeIds": {
+      "steam": "2795540"
+    },
     "dateChanged": "2025-12-15T11:14:48.882623-05:00"
   },
   {
@@ -21810,13 +20034,15 @@
     "logo": "",
     "native": false,
     "status": "Running",
-    "reference": "",
+    "reference": "https://www.protondb.com/app/2873440#t6svs18XiE",
     "anticheats": [
       "XIGNCODE3"
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "2873440"
+    },
     "dateChanged": "2025-12-15T11:14:48.882623-05:00"
   },
   {
@@ -21832,28 +20058,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
-    "dateChanged": "2025-12-15T11:14:48.882623-05:00"
-  },
-  {
-    "url": "",
-    "slug": "pubg-black-budget",
-    "name": "PUBG: Black Budget",
-    "logo": "",
-    "native": false,
-    "status": "Broken",
-    "reference": "",
-    "anticheats": [
-      "Zakynthos"
-    ],
-    "updates": [],
-    "notes": [
-      [
-        "Unreleased, Broken in Closed Playtest",
-        null
-      ]
-    ],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "2987800"
+    },
     "dateChanged": "2025-12-15T11:14:48.882623-05:00"
   },
   {
@@ -21866,11 +20073,13 @@
     "reference": "",
     "anticheats": [
       "Denuvo Anti-Cheat",
-	  "Easy Anti-Cheat"
+      "Easy Anti-Cheat"
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "2169200"
+    },
     "dateChanged": "2025-12-15T11:14:48.882623-05:00"
   },
   {
@@ -21890,7 +20099,7 @@
     "dateChanged": "2025-12-15T11:14:48.882623-05:00"
   },
   {
-    "url": "",
+    "url": "https://tf2classified.com/",
     "slug": "tf2-classic",
     "name": "Team Fortress 2 Classified",
     "logo": "",
@@ -21907,7 +20116,9 @@
         null
       ]
     ],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "3545060"
+    },
     "dateChanged": "2025-12-17T12:21:49.196311-05:00"
   },
   {
@@ -21941,7 +20152,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "3887700"
+    },
     "dateChanged": "2025-12-17T12:21:49.196311-05:00"
   },
   {
@@ -21957,7 +20170,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "3028330"
+    },
     "dateChanged": "2025-12-17T12:21:49.196311-05:00"
   },
   {
@@ -21973,7 +20188,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "273350"
+    },
     "dateChanged": "2025-12-17T12:21:49.196311-05:00"
   },
   {
@@ -21989,7 +20206,9 @@
     ],
     "updates": [],
     "notes": [],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "3473500"
+    },
     "dateChanged": "2025-12-17T12:21:49.196311-05:00"
   },
   {
@@ -22009,7 +20228,7 @@
     "dateChanged": "2025-12-17T12:21:49.196311-05:00"
   },
   {
-    "url": "",
+    "url": "https://www.triangle-factory.be/forefront",
     "slug": "forefront",
     "name": "Forefront",
     "logo": "",
@@ -22026,7 +20245,9 @@
         null
       ]
     ],
-    "storeIds": {},
+    "storeIds": {
+      "steam": "2981220"
+    },
     "dateChanged": "2025-12-17T12:21:49.197311-05:00"
   }
 ]
