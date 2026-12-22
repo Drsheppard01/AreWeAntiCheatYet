@@ -8627,6 +8627,25 @@
     "anticheats": [
       "VAC"
     ],
+    "updates": [],
+    "notes": [],
+    "storeIds": {
+      "steam": "227100"
+    },
+    "dateChanged": "2024-08-16T04:30:45.890Z"
+  },
+  {
+    "url": "https://miscreatedgame.com/",
+    "slug": "miscreated",
+    "name": "Miscreated",
+    "logo": "",
+    "native": false,
+    "status": "Supported",
+    "reference": "",
+    "anticheats": [
+      "VAC",
+      "Easy Anti-Cheat"
+    ],
     "updates": [
       {
         "name": "Easy Anti-Cheat reintegrated via EOS with Proton support (Update 1.2.7)",
