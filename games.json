@@ -2282,7 +2282,7 @@
     "status": "Supported",
     "reference": "https://steamdb.info/app/386180/history/?changeid=16318055",
     "anticheats": [
-      "Easy Anti-Cheat"
+      "BattlEye"
     ],
     "notes": [],
     "updates": [
@@ -2290,6 +2290,11 @@
         "name": "Steam Deck verified",
         "date": "Oct 10, 2022, 13:21 UTC",
         "reference": "https://steamdb.info/app/386180/history/?changeid=16318055"
+      },
+      {
+        "name": "Switched to BattlEye",
+        "date": "Jul 17, 2025, 00:00 UTC",
+        "reference": "https://crossout.net/en/news/304"
       }
     ],
     "storeIds": {
